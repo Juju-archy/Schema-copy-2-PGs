@@ -1,0 +1,6 @@
+{
+  "name": "local/pg-restore-test",
+  "require": {
+    "php": "^8.1"
+  }
+}
